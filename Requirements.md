@@ -3,10 +3,14 @@
 ## Go
 
 I'm running the latest Go version (go1.22.0), using Mux Router.
+To run backend use:
+go run main.go
 
 ## React
 
-This project uses React with React Router and React Hook Form (latest versions for both).
+This project uses React with Vite, React Router and React Hook Form (latest versions for both).
+To run frontend use:
+npm run dev
 
 ## Databse
 
